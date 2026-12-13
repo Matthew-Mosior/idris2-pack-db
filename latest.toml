@@ -727,7 +727,7 @@ test        = "tests/libtests.ipkg"
 [db.idris2-lsp]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-lsp"
-commit      = "3944b11f6f7caf7b2dc8112f6d7b2f3d49d8b95c"
+commit      = "935bf4d89963a670f8fc8289019bbee4a3c85a39"
 ipkg        = "idris2-lsp.ipkg"
 packagePath = true
 
@@ -1050,14 +1050,14 @@ packagePath = false
 [db.pack]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "591cbd2e4d0d47bd9e762af7904d60537e92efc8"
+commit      = "9a67ec6058f658fc345b7ab5335b9c0e115d5877"
 ipkg        = "pack.ipkg"
 packagePath = false
 
 [db.pack-admin]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "591cbd2e4d0d47bd9e762af7904d60537e92efc8"
+commit      = "9a67ec6058f658fc345b7ab5335b9c0e115d5877"
 ipkg        = "pack-admin.ipkg"
 packagePath = false
 
