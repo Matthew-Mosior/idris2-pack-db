@@ -59,6 +59,8 @@ jobs:
           apt-get install --yes libcrypt-dev
           # binutils-gold
           apt-get install --yes binutils-gold
+          # simd
+          apt-get install --yes libsimde-dev
       - name: Install pack-admin
         run: /root/.local/bin/pack --no-prompt install-app pack-admin
       - name: Copy HEAD
