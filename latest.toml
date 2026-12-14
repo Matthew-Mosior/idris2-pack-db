@@ -1,7 +1,7 @@
 [idris2]
 url     = "https://github.com/idris-lang/Idris2"
 version = "0.8.0"
-commit  = "c592ee92ac120249b023359a1be44b2f2933f256"
+commit  = "3c872b80521213a3baf5edbf132421e2c13499a0"
 
 [db.algdata]
 type        = "github"
@@ -352,7 +352,7 @@ test        = "tests/tests.ipkg"
 [db.deptycheck]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "4989882f333d2bd306e7b8b74dfb291650f32545"
+commit      = "db26f71c27d3639db2b4820aec4ff3414f29f61c"
 ipkg        = "deptycheck.ipkg"
 packagePath = false
 
@@ -436,7 +436,7 @@ packagePath = false
 [db.elab-util-extra]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "4989882f333d2bd306e7b8b74dfb291650f32545"
+commit      = "db26f71c27d3639db2b4820aec4ff3414f29f61c"
 ipkg        = "elab-util-extra/elab-util-extra.ipkg"
 packagePath = false
 test        = "elab-util-extra/tests/tests.ipkg"
