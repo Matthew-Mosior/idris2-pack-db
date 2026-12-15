@@ -1,7 +1,7 @@
 [idris2]
 url     = "https://github.com/idris-lang/Idris2"
 version = "0.8.0"
-commit  = "3c872b80521213a3baf5edbf132421e2c13499a0"
+commit  = "7727b3047a6fdb14df02b8076e0f264301204afd"
 
 [db.algdata]
 type        = "github"
@@ -197,7 +197,7 @@ packagePath = false
 [db.chem]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-chem"
-commit      = "aa9b760128f0c0b3b438a1aba0b07b9e26c92b41"
+commit      = "a292e4b602022f8176c24a9d0e850e4d07509a48"
 ipkg        = "chem.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -205,7 +205,7 @@ test        = "test/test.ipkg"
 [db.chem-generators]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-chem"
-commit      = "aa9b760128f0c0b3b438a1aba0b07b9e26c92b41"
+commit      = "a292e4b602022f8176c24a9d0e850e4d07509a48"
 ipkg        = "chem-generators/chem-generators.ipkg"
 packagePath = false
 
@@ -241,7 +241,7 @@ packagePath = false
 [db.containers]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-containers"
-commit      = "863db7bcd137d1391536106d4f63f50331f2874b"
+commit      = "c016c77c6fd84de725e6bca19d6fcd52d0a7beca"
 ipkg        = "containers.ipkg"
 packagePath = false
 
@@ -352,7 +352,7 @@ test        = "tests/tests.ipkg"
 [db.deptycheck]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "db26f71c27d3639db2b4820aec4ff3414f29f61c"
+commit      = "353ebbf20901d9b6bbcd1c3ac0a99f85385548a4"
 ipkg        = "deptycheck.ipkg"
 packagePath = false
 
@@ -436,7 +436,7 @@ packagePath = false
 [db.elab-util-extra]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "db26f71c27d3639db2b4820aec4ff3414f29f61c"
+commit      = "353ebbf20901d9b6bbcd1c3ac0a99f85385548a4"
 ipkg        = "elab-util-extra/elab-util-extra.ipkg"
 packagePath = false
 test        = "elab-util-extra/tests/tests.ipkg"
@@ -1050,14 +1050,14 @@ packagePath = false
 [db.pack]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "9a67ec6058f658fc345b7ab5335b9c0e115d5877"
+commit      = "fa473a6339050d84a050427379f97b9af0647573"
 ipkg        = "pack.ipkg"
 packagePath = false
 
 [db.pack-admin]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "9a67ec6058f658fc345b7ab5335b9c0e115d5877"
+commit      = "fa473a6339050d84a050427379f97b9af0647573"
 ipkg        = "pack-admin.ipkg"
 packagePath = false
 
@@ -1410,6 +1410,13 @@ commit      = "24a0a37332a97187e9e1bf923a0465b58f07a1a4"
 ipkg        = "sha.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
+
+[db.simd]
+type        = "github"
+url         = "https://github.com/Matthew-Mosior/idris2-simd"
+commit      = "f260341f04ef6981478ef05b659c7e049306fa76"
+ipkg        = "simd.ipkg"
+packagePath = false
 
 [db.simple-tests]
 type        = "github"
