@@ -1050,14 +1050,14 @@ packagePath = false
 [db.pack]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "fa473a6339050d84a050427379f97b9af0647573"
+commit      = "3028b4fa506a489c6408be244767b560a69fa56e"
 ipkg        = "pack.ipkg"
 packagePath = false
 
 [db.pack-admin]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-pack"
-commit      = "fa473a6339050d84a050427379f97b9af0647573"
+commit      = "3028b4fa506a489c6408be244767b560a69fa56e"
 ipkg        = "pack-admin.ipkg"
 packagePath = false
 
