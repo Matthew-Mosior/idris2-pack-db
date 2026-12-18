@@ -1,7 +1,7 @@
 [idris2]
 url     = "https://github.com/idris-lang/Idris2"
 version = "0.8.0"
-commit  = "7727b3047a6fdb14df02b8076e0f264301204afd"
+commit  = "8943b6eb9cff49cbb3019c264bd60bfc1d36a777"
 
 [db.algdata]
 type        = "github"
