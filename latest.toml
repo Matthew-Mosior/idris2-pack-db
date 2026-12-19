@@ -1,7 +1,7 @@
 [idris2]
 url     = "https://github.com/idris-lang/Idris2"
 version = "0.8.0"
-commit  = "8943b6eb9cff49cbb3019c264bd60bfc1d36a777"
+commit  = "0c25c06e4692599a78fff9103e64dd57fbafb632"
 
 [db.algdata]
 type        = "github"
@@ -13,7 +13,7 @@ packagePath = false
 [db.algebra]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-algebra"
-commit      = "45ebdcd6808e694994cb9639598bb27cad64df4b"
+commit      = "c2e43435cbd0fc52ea37167bc75b054cc9d0ce9f"
 ipkg        = "algebra.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -35,7 +35,7 @@ packagePath = false
 [db.array]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-array"
-commit      = "81a943b09186a06b5c0fad984fa94465e5da8686"
+commit      = "f8cadcce589f14ea8586fae4fded3db9afb9e12b"
 ipkg        = "array.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -50,56 +50,56 @@ packagePath = false
 [db.async]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async"
-commit      = "b5d7caa9f73891886e76515d51be551201e4c026"
+commit      = "b92c3b6121de4e0a77712fd48cf49cae7ba180e1"
 ipkg        = "async.ipkg"
 packagePath = false
 
 [db.async-dom]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async-dom"
-commit      = "d9117ad305ca434b94af10b96f3b9aefbb1fc2f9"
+commit      = "8aa6e0f840c3d8297fed6cfe1f8dd7f5487780df"
 ipkg        = "async-dom.ipkg"
 packagePath = false
 
 [db.async-dom-extra]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async-dom"
-commit      = "d9117ad305ca434b94af10b96f3b9aefbb1fc2f9"
+commit      = "8aa6e0f840c3d8297fed6cfe1f8dd7f5487780df"
 ipkg        = "extra/async-dom-extra.ipkg"
 packagePath = false
 
 [db.async-epoll]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async"
-commit      = "b5d7caa9f73891886e76515d51be551201e4c026"
+commit      = "b92c3b6121de4e0a77712fd48cf49cae7ba180e1"
 ipkg        = "async-epoll/async-epoll.ipkg"
 packagePath = false
 
 [db.async-js]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async"
-commit      = "b5d7caa9f73891886e76515d51be551201e4c026"
+commit      = "b92c3b6121de4e0a77712fd48cf49cae7ba180e1"
 ipkg        = "async-js/async-js.ipkg"
 packagePath = false
 
 [db.async-posix]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async"
-commit      = "b5d7caa9f73891886e76515d51be551201e4c026"
+commit      = "b92c3b6121de4e0a77712fd48cf49cae7ba180e1"
 ipkg        = "async-posix/async-posix.ipkg"
 packagePath = false
 
 [db.async-spec]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-async"
-commit      = "b5d7caa9f73891886e76515d51be551201e4c026"
+commit      = "b92c3b6121de4e0a77712fd48cf49cae7ba180e1"
 ipkg        = "async-spec/async-spec.ipkg"
 packagePath = false
 
 [db.barbies]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-barbies"
-commit      = "257201868668f94884a12c3de3b48ed84fce3a07"
+commit      = "b0806f9c0474de3a5881823e7fa6153cf708b043"
 ipkg        = "barbies.ipkg"
 packagePath = false
 
@@ -175,7 +175,7 @@ packagePath = false
 [db.bytestring]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-bytestring"
-commit      = "1c5c6160eef2a91b222d219383af6901c74b57e0"
+commit      = "c275f407ce73354e89104323e1557f1a97b68bb2"
 ipkg        = "bytestring.ipkg"
 packagePath = false
 
@@ -322,7 +322,7 @@ packagePath = false
 [db.darray]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-array"
-commit      = "81a943b09186a06b5c0fad984fa94465e5da8686"
+commit      = "f8cadcce589f14ea8586fae4fded3db9afb9e12b"
 ipkg        = "darray/darray.ipkg"
 packagePath = false
 
@@ -727,7 +727,7 @@ test        = "tests/libtests.ipkg"
 [db.idris2-lsp]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-lsp"
-commit      = "935bf4d89963a670f8fc8289019bbee4a3c85a39"
+commit      = "e2858bcbc3fcb87539edda3902ef6396529de406"
 ipkg        = "idris2-lsp.ipkg"
 packagePath = true
 
@@ -949,7 +949,7 @@ test        = "log4types-json/test/test.ipkg"
 [db.lsm-rrbvector]
 type        = "github"
 url         = "https://github.com/Matthew-Mosior/idris2-lsm-rrbvector"
-commit      = "1f4f53165c113da383f29de0d50dd69534b51e1d"
+commit      = "5704828331c33de6770e991263c2a1800086e427"
 ipkg        = "lsm-rrbvector.ipkg"
 packagePath = false
 test        = "test/test.ipkg"
@@ -1314,7 +1314,7 @@ packagePath = false
 [db.ref1]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-ref1"
-commit      = "7c7f732504fe3a1453c0c02060307903af264ab5"
+commit      = "aa3481eb07b371429129830390ebd8b0bbd2a194"
 ipkg        = "ref1.ipkg"
 packagePath = false
 
