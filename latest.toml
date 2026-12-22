@@ -698,7 +698,7 @@ test        = "tests/libtests.ipkg"
 [db.idris2-lsp]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-lsp"
-commit      = "b69feec321efcf72e94a245a59844d791fb6c57e"
+commit      = "d0a1ae78637d55a333fdd59ac87b76cb84d9aaaf"
 ipkg        = "idris2-lsp.ipkg"
 packagePath = true
 
