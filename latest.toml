@@ -190,7 +190,7 @@ test        = "test.ipkg"
 [db.cats-and-arrows]
 type        = "github"
 url         = "https://github.com/tokinanpa/cats-and-arrows"
-commit      = "c3855f1fcbb15448443217af51f0cc9e517a7e2a"
+commit      = "f444c0aa8483fed3efc88ab4cb4168bb660c793a"
 ipkg        = "cats-and-arrows.ipkg"
 packagePath = false
 
@@ -352,7 +352,7 @@ test        = "tests/tests.ipkg"
 [db.deptycheck]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "353ebbf20901d9b6bbcd1c3ac0a99f85385548a4"
+commit      = "dc62428bb55e64e2960fef8c7286269111992652"
 ipkg        = "deptycheck.ipkg"
 packagePath = false
 
@@ -415,7 +415,7 @@ packagePath = false
 [db.elab-util-extra]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "353ebbf20901d9b6bbcd1c3ac0a99f85385548a4"
+commit      = "dc62428bb55e64e2960fef8c7286269111992652"
 ipkg        = "elab-util-extra/elab-util-extra.ipkg"
 packagePath = false
 test        = "elab-util-extra/tests/tests.ipkg"
@@ -1000,7 +1000,7 @@ packagePath = false
 [db.numidr]
 type        = "github"
 url         = "https://github.com/tokinanpa/numidr"
-commit      = "bd1eee136662ef638628bca9907ae64f1b7538f9"
+commit      = "ff4aa20c5cf5c71a6444037660654962fb49aa0e"
 ipkg        = "numidr.ipkg"
 packagePath = false
 
@@ -1256,7 +1256,7 @@ test        = "tests/tests.ipkg"
 [db.ratio]
 type        = "github"
 url         = "https://github.com/tokinanpa/idris2-ratio"
-commit      = "1bdfde80d70c1dc63df186e32f7c86ba6545dff2"
+commit      = "120ba534fc8f1a518f1300b47588a96ace7e29fa"
 ipkg        = "ratio.ipkg"
 packagePath = false
 
