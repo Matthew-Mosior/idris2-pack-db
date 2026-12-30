@@ -1500,6 +1500,6 @@ ipkg   = "openssl.ipkg"
 
 [db.nghttp2]
 type   = "github"
-url    = "https://github.com/Matthew-Mosior/idris2-nghttp2/nghttp2"
+url    = "https://github.com/Matthew-Mosior/idris2-nghttp2"
 commit = "main"
-ipkg   = "nghttp2.ipkg"
+ipkg   = "nghttp2/nghttp2.ipkg"
