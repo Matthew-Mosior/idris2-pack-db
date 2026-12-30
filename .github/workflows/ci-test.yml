@@ -64,6 +64,8 @@ jobs:
           # openssl
           apt-get install --yes pkg-config
           apt-get install --yes libssl-dev
+          # nghttp2
+          apt-get install --yes libnghttp2-dev
       - name: Install pack-admin
         run: /root/.local/bin/pack --no-prompt install-app pack-admin
       - name: Copy HEAD
