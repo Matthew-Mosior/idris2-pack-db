@@ -69,6 +69,8 @@ jobs:
           # openssl
           apt-get install --yes pkg-config
           apt-get install --yes libssl-dev
+          # nghttp2
+          apt-get install --yes libnghttp2-dev
       - name: Use latest pack commit
         run: |
           /root/.local/bin/pack info

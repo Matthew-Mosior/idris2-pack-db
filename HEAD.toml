@@ -1497,3 +1497,9 @@ type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-openssl"
 commit = "main"
 ipkg   = "openssl.ipkg"
+
+[db.nghttp2]
+type   = "github"
+url    = "https://github.com/Matthew-Mosior/idris2-nghttp2"
+commit = "main"
+ipkg   = "nghttp2/nghttp2.ipkg"
