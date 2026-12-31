@@ -1498,6 +1498,12 @@ url    = "https://github.com/Matthew-Mosior/idris2-openssl"
 commit = "main"
 ipkg   = "openssl.ipkg"
 
+[db.async-transport]
+type   = "github"
+url    = "https://github.com/Matthew-Mosior/idris2-async-transport"
+commit = "main"
+ipkg   = "async-transport/async-transport.ipkg"
+
 [db.nghttp2]
 type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-nghttp2"
