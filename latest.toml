@@ -1,7 +1,7 @@
 [idris2]
 url     = "https://github.com/idris-lang/Idris2"
 version = "0.8.0"
-commit  = "61c3726f6e1f5dad89c1a6bf9b9bb73a8e886a94"
+commit  = "8a3ddca5853fd8b7dadbb504eec6d277fef1dc31"
 
 [db.algdata]
 type        = "github"
@@ -190,7 +190,7 @@ test        = "test.ipkg"
 [db.cats-and-arrows]
 type        = "github"
 url         = "https://github.com/tokinanpa/cats-and-arrows"
-commit      = "b97034882c34f6dd1211bdb9a2137969e00cca4a"
+commit      = "8995387d7e22f5bf44cb9e0242ea46fe4454b1fb"
 ipkg        = "cats-and-arrows.ipkg"
 packagePath = false
 
@@ -352,7 +352,7 @@ test        = "tests/tests.ipkg"
 [db.deptycheck]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "dc62428bb55e64e2960fef8c7286269111992652"
+commit      = "866ccad00497b9b25ccd87750bd88cd5ba44a0bd"
 ipkg        = "deptycheck.ipkg"
 packagePath = false
 
@@ -391,13 +391,6 @@ commit      = "028eb21c8f157037b2fa75e3f911cb33471e2774"
 ipkg        = "dtypes.ipkg"
 packagePath = false
 
-[db.effect]
-type        = "github"
-url         = "https://github.com/Russoul/Idris2-Effect"
-commit      = "b76dce14b79a5f743243a294c3474c6f113f8e3a"
-ipkg        = "effect.ipkg"
-packagePath = false
-
 [db.elab-pretty]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-elab-util"
@@ -415,7 +408,7 @@ packagePath = false
 [db.elab-util-extra]
 type        = "github"
 url         = "https://github.com/buzden/deptycheck"
-commit      = "dc62428bb55e64e2960fef8c7286269111992652"
+commit      = "866ccad00497b9b25ccd87750bd88cd5ba44a0bd"
 ipkg        = "elab-util-extra/elab-util-extra.ipkg"
 packagePath = false
 test        = "elab-util-extra/tests/tests.ipkg"
@@ -445,7 +438,7 @@ test        = "tests/test.ipkg"
 [db.evince]
 type        = "github"
 url         = "https://github.com/bio-aeon/evince"
-commit      = "3cc935b9b0794b7bac7fe48b97c6e422e1476692"
+commit      = "3ac0869e1154080fff59dd650168f7122ea56164"
 ipkg        = "evince/evince.ipkg"
 packagePath = false
 test        = "evince/test/test.ipkg"
@@ -453,7 +446,7 @@ test        = "evince/test/test.ipkg"
 [db.evince-async]
 type        = "github"
 url         = "https://github.com/bio-aeon/evince"
-commit      = "3cc935b9b0794b7bac7fe48b97c6e422e1476692"
+commit      = "3ac0869e1154080fff59dd650168f7122ea56164"
 ipkg        = "evince-async/evince-async.ipkg"
 packagePath = false
 test        = "evince-async/test/test.ipkg"
@@ -461,14 +454,14 @@ test        = "evince-async/test/test.ipkg"
 [db.evince-async-js]
 type        = "github"
 url         = "https://github.com/bio-aeon/evince"
-commit      = "3cc935b9b0794b7bac7fe48b97c6e422e1476692"
+commit      = "3ac0869e1154080fff59dd650168f7122ea56164"
 ipkg        = "evince-async-js/evince-async-js.ipkg"
 packagePath = false
 
 [db.evince-async-posix]
 type        = "github"
 url         = "https://github.com/bio-aeon/evince"
-commit      = "3cc935b9b0794b7bac7fe48b97c6e422e1476692"
+commit      = "3ac0869e1154080fff59dd650168f7122ea56164"
 ipkg        = "evince-async-posix/evince-async-posix.ipkg"
 packagePath = false
 test        = "evince-async-posix/test/test.ipkg"
@@ -476,7 +469,7 @@ test        = "evince-async-posix/test/test.ipkg"
 [db.evince-hedgehog]
 type        = "github"
 url         = "https://github.com/bio-aeon/evince"
-commit      = "3cc935b9b0794b7bac7fe48b97c6e422e1476692"
+commit      = "3ac0869e1154080fff59dd650168f7122ea56164"
 ipkg        = "evince-hedgehog/evince-hedgehog.ipkg"
 packagePath = false
 test        = "evince-hedgehog/test/test.ipkg"
@@ -602,7 +595,7 @@ packagePath = false
 [db.hedgehog]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-hedgehog"
-commit      = "4b9c9628e5d2aa0d76beb6d9daceaa9030848373"
+commit      = "d3512f07f19d27ce06130e5e728de39c5abde2de"
 ipkg        = "hedgehog.ipkg"
 packagePath = false
 test        = "tests/tests.ipkg"
@@ -625,7 +618,7 @@ packagePath = false
 [db.http]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-http"
-commit      = "0ff06cf2c831cc9283d2e539978fedf599df2b17"
+commit      = "43e45aa978ef63a6e3e1f65237773ce460e3b40d"
 ipkg        = "http.ipkg"
 packagePath = false
 
@@ -698,7 +691,7 @@ test        = "tests/libtests.ipkg"
 [db.idris2-lsp]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-lsp"
-commit      = "d0a1ae78637d55a333fdd59ac87b76cb84d9aaaf"
+commit      = "f49ad040de88012a2ca753522036b39ebafdd3b9"
 ipkg        = "idris2-lsp.ipkg"
 packagePath = true
 
@@ -928,7 +921,7 @@ test        = "test/test.ipkg"
 [db.lsp-lib]
 type        = "github"
 url         = "https://github.com/idris-community/lsp-lib"
-commit      = "512504c6680f9ee45d82f1cc06c596cc0be7c4ea"
+commit      = "4c8cc367ed8cc05e0807d4123b3131930ce6850e"
 ipkg        = "lsp-lib.ipkg"
 packagePath = false
 
@@ -990,6 +983,13 @@ commit      = "83a9b03196d3a93b841cf281b649512313084a1a"
 ipkg        = "nested.ipkg"
 packagePath = false
 
+[db.nghttp2]
+type        = "github"
+url         = "https://github.com/Matthew-Mosior/idris2-nghttp2"
+commit      = "a6e9c3bd5027358efd5779b83bce5cda879f21da"
+ipkg        = "nghttp2/nghttp2.ipkg"
+packagePath = false
+
 [db.node]
 type        = "github"
 url         = "https://github.com/kbertalan/idris2-node"
@@ -1014,7 +1014,7 @@ packagePath = false
 [db.openssl]
 type        = "github"
 url         = "https://github.com/Matthew-Mosior/idris2-openssl"
-commit      = "fedf209a4ecd2f75687567cc7320908771e93648"
+commit      = "fa95f4846e78467f7578f3d02e59b912b310ab5e"
 ipkg        = "openssl.ipkg"
 packagePath = false
 
@@ -1255,7 +1255,7 @@ packagePath = false
 [db.random-pure]
 type        = "github"
 url         = "https://github.com/buzden/idris2-random-pure"
-commit      = "034583c618d3af45d2d7d789831c7a1b3af5196d"
+commit      = "4a940dc064fabe694b4f4885dd7a77689f8e97ca"
 ipkg        = "random-pure.ipkg"
 packagePath = false
 test        = "tests/tests.ipkg"
@@ -1330,7 +1330,7 @@ packagePath = false
 [db.scgi]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-scgi"
-commit      = "f1dcfc48362310d767ace1e54f8f26af0e2a23ee"
+commit      = "7b63769913d8cb44ac831c1e3a13100fa5353604"
 ipkg        = "scgi.ipkg"
 packagePath = false
 
@@ -1539,7 +1539,7 @@ packagePath = false
 [db.tls]
 type        = "github"
 url         = "https://github.com/idris-community/idris2-tls"
-commit      = "1cdb33995466ae11a16e22c4fa45e75461bc7721"
+commit      = "49f39c305290728222c96740b7680dd228a3369c"
 ipkg        = "tls.ipkg"
 packagePath = false
 
